@@ -33,6 +33,7 @@ void	append_node(t_stack_node **stack, int nbr)
 	if (NULL == node)
 		return ;
 	node->next = NULL;
+	node->cheapest = false;
 	node->value = nbr;
 	if (NULL == *stack)
 	{
